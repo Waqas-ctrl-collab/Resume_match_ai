@@ -1,0 +1,301 @@
+candidate_id,city,years_exp,raw_skills,resume_text
+1,Karachi,0,"['React', 'python ', 'SQL']",Candidate 1 has experience in technology.
+2,Karachi,10,['SQL'],Candidate 2 has experience in technology.
+3,Karachi,0,['React'],Candidate 3 has experience in technology.
+4,Lahore,8,['React'],Candidate 4 has experience in technology.
+5,Hyderabad,3,"['Node.js', 'SQL', 'Python', 'python ']",Candidate 5 has experience in technology.
+6,Hyderabad,5,"['Java', 'python ', 'Machine Learning']",Candidate 6 has experience in technology.
+7,Karachi,1,"['python ', 'Java', 'SQL', 'Node.js']",Candidate 7 has experience in technology.
+8,Islamabad,0,"['python ', 'React', 'Python', 'Node.js']",Candidate 8 has experience in technology.
+9,Islamabad,10,"['React', 'NodeJS', 'Python']",Candidate 9 has experience in technology.
+10,Karachi,10,"['Node.js', 'Python']",Candidate 10 has experience in technology.
+11,Lahore,1,"['Node.js', 'React', 'NodeJS', 'Java']",Candidate 11 has experience in technology.
+12,Lahore,5,"['React', 'NodeJS', 'Java']",Candidate 12 has experience in technology.
+13,Karachi,9,"['React', 'python ']",Candidate 13 has experience in technology.
+14,Hyderabad,6,"['React', 'NodeJS', 'Java']",Candidate 14 has experience in technology.
+15,Karachi,3,['NodeJS'],Candidate 15 has experience in technology.
+16,Hyderabad,4,['React'],Candidate 16 has experience in technology.
+17,Islamabad,3,"['SQL', 'NodeJS', 'React', 'python ']",Candidate 17 has experience in technology.
+18,Islamabad,2,"['Node.js', 'NodeJS']",Candidate 18 has experience in technology.
+19,Hyderabad,9,"['NodeJS', 'python ', 'SQL', 'Node.js']",Candidate 19 has experience in technology.
+20,Hyderabad,1,['python '],Candidate 20 has experience in technology.
+21,Lahore,10,"['SQL', 'Node.js']",Candidate 21 has experience in technology.
+22,Karachi,6,"['Machine Learning', 'Node.js', 'Java', 'SQL']",Candidate 22 has experience in technology.
+23,Karachi,10,['Node.js'],Candidate 23 has experience in technology.
+24,Islamabad,1,"['SQL', 'python ', 'React']",Candidate 24 has experience in technology.
+25,Karachi,4,"['python ', 'SQL']",Candidate 25 has experience in technology.
+26,Islamabad,10,"['Java', 'Machine Learning']",Candidate 26 has experience in technology.
+27,Lahore,8,['NodeJS'],Candidate 27 has experience in technology.
+28,Hyderabad,0,['NodeJS'],Candidate 28 has experience in technology.
+29,Islamabad,3,['React'],Candidate 29 has experience in technology.
+30,Karachi,1,"['python ', 'SQL', 'Node.js', 'Machine Learning']",Candidate 30 has experience in technology.
+31,Lahore,10,"['Java', 'Machine Learning', 'Node.js', 'NodeJS']",Candidate 31 has experience in technology.
+32,Hyderabad,3,"['Node.js', 'React']",Candidate 32 has experience in technology.
+33,Islamabad,7,"['python ', 'Machine Learning', 'SQL', 'Python']",Candidate 33 has experience in technology.
+34,Islamabad,0,"['React', 'Python']",Candidate 34 has experience in technology.
+35,Karachi,10,['React'],Candidate 35 has experience in technology.
+36,Karachi,0,"['python ', 'Node.js', 'Machine Learning']",Candidate 36 has experience in technology.
+37,Islamabad,10,"['React', 'Node.js', 'python ', 'SQL']",Candidate 37 has experience in technology.
+38,Hyderabad,3,"['SQL', 'python ', 'Python', 'NodeJS']",Candidate 38 has experience in technology.
+39,Hyderabad,5,"['SQL', 'React', 'NodeJS', 'Python']",Candidate 39 has experience in technology.
+40,Karachi,0,"['NodeJS', 'SQL', 'Python', 'python ']",Candidate 40 has experience in technology.
+41,Lahore,3,"['Java', 'React', 'python ', 'Machine Learning']",Candidate 41 has experience in technology.
+42,Hyderabad,3,['Machine Learning'],Candidate 42 has experience in technology.
+43,Karachi,0,['python '],Candidate 43 has experience in technology.
+44,Lahore,2,"['Machine Learning', 'React', 'python ', 'SQL']",Candidate 44 has experience in technology.
+45,Karachi,2,"['Python', 'React', 'Java', 'SQL']",Candidate 45 has experience in technology.
+46,Islamabad,6,"['Java', 'python ', 'Machine Learning', 'SQL']",Candidate 46 has experience in technology.
+47,Karachi,9,['NodeJS'],Candidate 47 has experience in technology.
+48,Karachi,0,"['Java', 'Python', 'Node.js', 'SQL']",Candidate 48 has experience in technology.
+49,Lahore,1,['React'],Candidate 49 has experience in technology.
+50,Hyderabad,1,"['Python', 'Node.js']",Candidate 50 has experience in technology.
+51,Karachi,6,"['Node.js', 'python ', 'NodeJS']",Candidate 51 has experience in technology.
+52,Islamabad,3,"['SQL', 'python ', 'NodeJS']",Candidate 52 has experience in technology.
+53,Islamabad,7,"['python ', 'Python', 'React']",Candidate 53 has experience in technology.
+54,Karachi,1,"['Node.js', 'python ']",Candidate 54 has experience in technology.
+55,Islamabad,1,"['NodeJS', 'Java']",Candidate 55 has experience in technology.
+56,Lahore,7,"['Python', 'NodeJS', 'Node.js']",Candidate 56 has experience in technology.
+57,Islamabad,10,['Java'],Candidate 57 has experience in technology.
+58,Islamabad,1,['Java'],Candidate 58 has experience in technology.
+59,Islamabad,4,"['NodeJS', 'python ']",Candidate 59 has experience in technology.
+60,Islamabad,8,"['Node.js', 'SQL', 'Python', 'NodeJS']",Candidate 60 has experience in technology.
+61,Hyderabad,4,['Python'],Candidate 61 has experience in technology.
+62,Islamabad,2,"['Java', 'NodeJS', 'React']",Candidate 62 has experience in technology.
+63,Hyderabad,8,['python '],Candidate 63 has experience in technology.
+64,Karachi,2,['NodeJS'],Candidate 64 has experience in technology.
+65,Lahore,6,"['Python', 'Java']",Candidate 65 has experience in technology.
+66,Islamabad,0,"['React', 'NodeJS', 'python ']",Candidate 66 has experience in technology.
+67,Karachi,5,"['Java', 'python ', 'SQL', 'NodeJS']",Candidate 67 has experience in technology.
+68,Hyderabad,0,"['NodeJS', 'SQL']",Candidate 68 has experience in technology.
+69,Hyderabad,10,"['Node.js', 'python ']",Candidate 69 has experience in technology.
+70,Karachi,6,['Machine Learning'],Candidate 70 has experience in technology.
+71,Lahore,3,"['NodeJS', 'Java', 'python ', 'Machine Learning']",Candidate 71 has experience in technology.
+72,Karachi,10,"['SQL', 'Java']",Candidate 72 has experience in technology.
+73,Islamabad,1,"['NodeJS', 'Machine Learning', 'Node.js']",Candidate 73 has experience in technology.
+74,Hyderabad,10,"['Python', 'Machine Learning', 'Java']",Candidate 74 has experience in technology.
+75,Lahore,9,"['Python', 'Machine Learning', 'Node.js']",Candidate 75 has experience in technology.
+76,Hyderabad,5,"['SQL', 'Node.js', 'Machine Learning']",Candidate 76 has experience in technology.
+77,Karachi,6,"['Node.js', 'Python']",Candidate 77 has experience in technology.
+78,Hyderabad,0,"['NodeJS', 'React']",Candidate 78 has experience in technology.
+79,Karachi,10,"['NodeJS', 'Machine Learning', 'Python']",Candidate 79 has experience in technology.
+80,Islamabad,8,"['SQL', 'Java', 'React']",Candidate 80 has experience in technology.
+81,Islamabad,8,"['React', 'Machine Learning']",Candidate 81 has experience in technology.
+82,Hyderabad,10,"['Node.js', 'React']",Candidate 82 has experience in technology.
+83,Karachi,4,"['React', 'Machine Learning', 'Node.js']",Candidate 83 has experience in technology.
+84,Islamabad,7,"['Machine Learning', 'NodeJS', 'python ', 'Node.js']",Candidate 84 has experience in technology.
+85,Hyderabad,2,['Node.js'],Candidate 85 has experience in technology.
+86,Islamabad,1,"['Node.js', 'python ']",Candidate 86 has experience in technology.
+87,Lahore,2,['Python'],Candidate 87 has experience in technology.
+88,Lahore,7,['Machine Learning'],Candidate 88 has experience in technology.
+89,Hyderabad,10,"['SQL', 'React']",Candidate 89 has experience in technology.
+90,Hyderabad,3,"['Python', 'SQL']",Candidate 90 has experience in technology.
+91,Karachi,6,"['Java', 'SQL']",Candidate 91 has experience in technology.
+92,Hyderabad,0,"['python ', 'React']",Candidate 92 has experience in technology.
+93,Lahore,7,"['Machine Learning', 'Node.js', 'NodeJS']",Candidate 93 has experience in technology.
+94,Hyderabad,8,"['Java', 'NodeJS', 'React', 'SQL']",Candidate 94 has experience in technology.
+95,Islamabad,3,"['Machine Learning', 'NodeJS', 'python ']",Candidate 95 has experience in technology.
+96,Islamabad,7,['Node.js'],Candidate 96 has experience in technology.
+97,Lahore,4,"['NodeJS', 'Node.js', 'Python']",Candidate 97 has experience in technology.
+98,Lahore,2,"['SQL', 'NodeJS']",Candidate 98 has experience in technology.
+99,Lahore,3,['SQL'],Candidate 99 has experience in technology.
+100,Hyderabad,5,"['SQL', 'Python', 'python ', 'React']",Candidate 100 has experience in technology.
+101,Hyderabad,9,['SQL'],Candidate 101 has experience in technology.
+102,Hyderabad,0,"['Node.js', 'SQL', 'React']",Candidate 102 has experience in technology.
+103,Hyderabad,8,"['Machine Learning', 'python ']",Candidate 103 has experience in technology.
+104,Islamabad,6,"['Python', 'React', 'Java', 'SQL']",Candidate 104 has experience in technology.
+105,Lahore,7,"['Python', 'React']",Candidate 105 has experience in technology.
+106,Karachi,1,"['Java', 'SQL', 'React', 'python ']",Candidate 106 has experience in technology.
+107,Karachi,4,"['NodeJS', 'python ', 'React', 'Java']",Candidate 107 has experience in technology.
+108,Islamabad,6,"['SQL', 'Java', 'Python']",Candidate 108 has experience in technology.
+109,Hyderabad,0,['NodeJS'],Candidate 109 has experience in technology.
+110,Lahore,10,['Python'],Candidate 110 has experience in technology.
+111,Karachi,3,"['Python', 'Node.js']",Candidate 111 has experience in technology.
+112,Lahore,3,"['Machine Learning', 'NodeJS']",Candidate 112 has experience in technology.
+113,Karachi,9,"['Machine Learning', 'NodeJS']",Candidate 113 has experience in technology.
+114,Islamabad,5,"['python ', 'SQL']",Candidate 114 has experience in technology.
+115,Lahore,4,['Python'],Candidate 115 has experience in technology.
+116,Islamabad,9,"['SQL', 'NodeJS', 'python ', 'Python']",Candidate 116 has experience in technology.
+117,Lahore,1,"['python ', 'SQL', 'Node.js']",Candidate 117 has experience in technology.
+118,Karachi,5,"['NodeJS', 'Python', 'Node.js', 'Java']",Candidate 118 has experience in technology.
+119,Karachi,6,"['python ', 'React', 'Java', 'SQL']",Candidate 119 has experience in technology.
+120,Lahore,6,"['Node.js', 'Machine Learning']",Candidate 120 has experience in technology.
+121,Hyderabad,7,"['Node.js', 'Java', 'python ', 'Python']",Candidate 121 has experience in technology.
+122,Islamabad,7,"['Machine Learning', 'Node.js']",Candidate 122 has experience in technology.
+123,Hyderabad,5,['Machine Learning'],Candidate 123 has experience in technology.
+124,Islamabad,2,"['React', 'Java', 'SQL', 'NodeJS']",Candidate 124 has experience in technology.
+125,Islamabad,9,"['Python', 'Node.js', 'python ']",Candidate 125 has experience in technology.
+126,Karachi,3,"['Machine Learning', 'Node.js', 'python ', 'React']",Candidate 126 has experience in technology.
+127,Hyderabad,7,['python '],Candidate 127 has experience in technology.
+128,Islamabad,3,"['React', 'Java', 'NodeJS', 'Node.js']",Candidate 128 has experience in technology.
+129,Islamabad,7,"['SQL', 'NodeJS', 'Node.js']",Candidate 129 has experience in technology.
+130,Islamabad,5,"['Node.js', 'Java', 'SQL', 'python ']",Candidate 130 has experience in technology.
+131,Karachi,3,"['python ', 'NodeJS', 'Node.js']",Candidate 131 has experience in technology.
+132,Lahore,3,"['Machine Learning', 'Java']",Candidate 132 has experience in technology.
+133,Islamabad,1,"['Node.js', 'python ']",Candidate 133 has experience in technology.
+134,Islamabad,2,"['Python', 'NodeJS', 'Node.js']",Candidate 134 has experience in technology.
+135,Lahore,4,['Python'],Candidate 135 has experience in technology.
+136,Islamabad,2,"['python ', 'SQL', 'Python', 'Node.js']",Candidate 136 has experience in technology.
+137,Islamabad,7,"['Machine Learning', 'Java', 'python ', 'Python']",Candidate 137 has experience in technology.
+138,Islamabad,7,['python '],Candidate 138 has experience in technology.
+139,Hyderabad,7,['Python'],Candidate 139 has experience in technology.
+140,Lahore,2,"['python ', 'Machine Learning', 'Python']",Candidate 140 has experience in technology.
+141,Hyderabad,9,"['SQL', 'React']",Candidate 141 has experience in technology.
+142,Hyderabad,4,"['Node.js', 'Machine Learning', 'SQL', 'Python']",Candidate 142 has experience in technology.
+143,Karachi,3,"['Node.js', 'NodeJS']",Candidate 143 has experience in technology.
+144,Karachi,2,"['Java', 'Node.js']",Candidate 144 has experience in technology.
+145,Karachi,2,['SQL'],Candidate 145 has experience in technology.
+146,Hyderabad,9,"['Node.js', 'Python', 'python ', 'Java']",Candidate 146 has experience in technology.
+147,Islamabad,7,['React'],Candidate 147 has experience in technology.
+148,Islamabad,10,"['SQL', 'Python']",Candidate 148 has experience in technology.
+149,Lahore,10,"['Node.js', 'SQL']",Candidate 149 has experience in technology.
+150,Lahore,1,['Java'],Candidate 150 has experience in technology.
+151,Islamabad,9,"['Machine Learning', 'Python', 'React']",Candidate 151 has experience in technology.
+152,Islamabad,6,"['Machine Learning', 'React', 'Python']",Candidate 152 has experience in technology.
+153,Karachi,6,"['Node.js', 'Python', 'SQL']",Candidate 153 has experience in technology.
+154,Lahore,10,['Node.js'],Candidate 154 has experience in technology.
+155,Karachi,2,"['Machine Learning', 'Java', 'python ', 'Node.js']",Candidate 155 has experience in technology.
+156,Hyderabad,10,"['python ', 'React', 'Java', 'SQL']",Candidate 156 has experience in technology.
+157,Islamabad,5,['Java'],Candidate 157 has experience in technology.
+158,Islamabad,6,"['Node.js', 'NodeJS', 'React', 'Machine Learning']",Candidate 158 has experience in technology.
+159,Karachi,7,['NodeJS'],Candidate 159 has experience in technology.
+160,Islamabad,5,['SQL'],Candidate 160 has experience in technology.
+161,Karachi,10,"['SQL', 'Python', 'python ', 'Node.js']",Candidate 161 has experience in technology.
+162,Islamabad,9,"['Machine Learning', 'SQL', 'Python', 'python ']",Candidate 162 has experience in technology.
+163,Islamabad,8,"['Node.js', 'React']",Candidate 163 has experience in technology.
+164,Hyderabad,1,['React'],Candidate 164 has experience in technology.
+165,Lahore,4,['SQL'],Candidate 165 has experience in technology.
+166,Karachi,3,['Machine Learning'],Candidate 166 has experience in technology.
+167,Karachi,10,"['Machine Learning', 'NodeJS']",Candidate 167 has experience in technology.
+168,Islamabad,8,"['SQL', 'Machine Learning', 'React']",Candidate 168 has experience in technology.
+169,Hyderabad,3,"['Java', 'React', 'python ', 'Node.js']",Candidate 169 has experience in technology.
+170,Lahore,1,"['SQL', 'Java', 'Node.js']",Candidate 170 has experience in technology.
+171,Islamabad,0,"['Node.js', 'SQL', 'Machine Learning']",Candidate 171 has experience in technology.
+172,Hyderabad,2,"['Machine Learning', 'Java', 'SQL', 'Node.js']",Candidate 172 has experience in technology.
+173,Hyderabad,7,"['React', 'NodeJS', 'python ']",Candidate 173 has experience in technology.
+174,Hyderabad,3,"['Python', 'Java', 'NodeJS', 'React']",Candidate 174 has experience in technology.
+175,Hyderabad,6,"['Machine Learning', 'Python']",Candidate 175 has experience in technology.
+176,Lahore,8,"['python ', 'SQL', 'React']",Candidate 176 has experience in technology.
+177,Karachi,8,"['Python', 'NodeJS', 'python ', 'React']",Candidate 177 has experience in technology.
+178,Lahore,1,"['Node.js', 'Java', 'Machine Learning', 'React']",Candidate 178 has experience in technology.
+179,Karachi,5,"['NodeJS', 'Machine Learning', 'SQL', 'React']",Candidate 179 has experience in technology.
+180,Karachi,9,['React'],Candidate 180 has experience in technology.
+181,Islamabad,3,['SQL'],Candidate 181 has experience in technology.
+182,Karachi,10,['Machine Learning'],Candidate 182 has experience in technology.
+183,Lahore,4,['Python'],Candidate 183 has experience in technology.
+184,Islamabad,0,"['NodeJS', 'Java', 'React']",Candidate 184 has experience in technology.
+185,Lahore,3,"['Java', 'python ', 'SQL', 'Python']",Candidate 185 has experience in technology.
+186,Hyderabad,9,"['Machine Learning', 'Node.js']",Candidate 186 has experience in technology.
+187,Lahore,3,"['Node.js', 'React', 'Java', 'Python']",Candidate 187 has experience in technology.
+188,Hyderabad,4,"['python ', 'React']",Candidate 188 has experience in technology.
+189,Islamabad,9,"['SQL', 'NodeJS', 'Java']",Candidate 189 has experience in technology.
+190,Hyderabad,4,"['SQL', 'Machine Learning']",Candidate 190 has experience in technology.
+191,Hyderabad,1,"['SQL', 'Node.js']",Candidate 191 has experience in technology.
+192,Islamabad,9,"['Node.js', 'Python', 'NodeJS']",Candidate 192 has experience in technology.
+193,Hyderabad,4,['Python'],Candidate 193 has experience in technology.
+194,Hyderabad,4,"['NodeJS', 'python ']",Candidate 194 has experience in technology.
+195,Lahore,9,"['Java', 'NodeJS', 'Python']",Candidate 195 has experience in technology.
+196,Karachi,4,"['Python', 'Node.js', 'Java', 'python ']",Candidate 196 has experience in technology.
+197,Karachi,4,"['SQL', 'python ', 'Machine Learning']",Candidate 197 has experience in technology.
+198,Lahore,8,"['Node.js', 'SQL', 'python ']",Candidate 198 has experience in technology.
+199,Islamabad,7,"['NodeJS', 'SQL', 'Python']",Candidate 199 has experience in technology.
+200,Hyderabad,1,"['React', 'SQL']",Candidate 200 has experience in technology.
+201,Hyderabad,8,"['python ', 'SQL', 'React']",Candidate 201 has experience in technology.
+202,Karachi,4,['Machine Learning'],Candidate 202 has experience in technology.
+203,Islamabad,10,"['SQL', 'Machine Learning', 'NodeJS']",Candidate 203 has experience in technology.
+204,Islamabad,1,"['Machine Learning', 'Python']",Candidate 204 has experience in technology.
+205,Islamabad,9,"['python ', 'NodeJS']",Candidate 205 has experience in technology.
+206,Hyderabad,4,"['python ', 'Machine Learning', 'Python', 'NodeJS']",Candidate 206 has experience in technology.
+207,Islamabad,7,['python '],Candidate 207 has experience in technology.
+208,Lahore,8,"['SQL', 'React']",Candidate 208 has experience in technology.
+209,Islamabad,10,"['Java', 'React', 'NodeJS', 'Python']",Candidate 209 has experience in technology.
+210,Hyderabad,9,"['Node.js', 'Python', 'NodeJS', 'Java']",Candidate 210 has experience in technology.
+211,Lahore,7,"['React', 'SQL', 'Java', 'Python']",Candidate 211 has experience in technology.
+212,Islamabad,8,"['Python', 'React', 'Java']",Candidate 212 has experience in technology.
+213,Lahore,1,"['python ', 'NodeJS', 'Machine Learning', 'Node.js']",Candidate 213 has experience in technology.
+214,Karachi,0,"['React', 'python ', 'Node.js']",Candidate 214 has experience in technology.
+215,Lahore,1,"['React', 'SQL']",Candidate 215 has experience in technology.
+216,Lahore,5,"['Python', 'Java']",Candidate 216 has experience in technology.
+217,Lahore,2,"['Java', 'Python', 'NodeJS']",Candidate 217 has experience in technology.
+218,Karachi,2,['NodeJS'],Candidate 218 has experience in technology.
+219,Lahore,9,"['Python', 'python ', 'Java']",Candidate 219 has experience in technology.
+220,Karachi,2,"['python ', 'NodeJS', 'Python', 'React']",Candidate 220 has experience in technology.
+221,Hyderabad,5,['Machine Learning'],Candidate 221 has experience in technology.
+222,Lahore,9,['Node.js'],Candidate 222 has experience in technology.
+223,Hyderabad,10,['Python'],Candidate 223 has experience in technology.
+224,Hyderabad,6,"['python ', 'React', 'NodeJS', 'SQL']",Candidate 224 has experience in technology.
+225,Karachi,1,"['Java', 'Python', 'python ']",Candidate 225 has experience in technology.
+226,Islamabad,9,"['SQL', 'Node.js', 'Machine Learning']",Candidate 226 has experience in technology.
+227,Islamabad,7,"['python ', 'SQL', 'NodeJS', 'Python']",Candidate 227 has experience in technology.
+228,Lahore,6,"['React', 'Machine Learning', 'Java', 'SQL']",Candidate 228 has experience in technology.
+229,Hyderabad,6,['NodeJS'],Candidate 229 has experience in technology.
+230,Hyderabad,5,"['NodeJS', 'python ', 'Machine Learning']",Candidate 230 has experience in technology.
+231,Hyderabad,1,['python '],Candidate 231 has experience in technology.
+232,Karachi,6,['NodeJS'],Candidate 232 has experience in technology.
+233,Lahore,8,['NodeJS'],Candidate 233 has experience in technology.
+234,Karachi,6,"['SQL', 'Machine Learning', 'NodeJS']",Candidate 234 has experience in technology.
+235,Karachi,4,"['NodeJS', 'Python', 'Node.js']",Candidate 235 has experience in technology.
+236,Lahore,2,"['React', 'SQL', 'Python', 'Java']",Candidate 236 has experience in technology.
+237,Islamabad,1,"['React', 'SQL', 'Machine Learning']",Candidate 237 has experience in technology.
+238,Karachi,9,"['Python', 'python ', 'Java']",Candidate 238 has experience in technology.
+239,Islamabad,5,"['Python', 'python ', 'SQL']",Candidate 239 has experience in technology.
+240,Hyderabad,1,"['Python', 'Machine Learning']",Candidate 240 has experience in technology.
+241,Lahore,6,"['Machine Learning', 'Java', 'python ', 'SQL']",Candidate 241 has experience in technology.
+242,Islamabad,5,['Python'],Candidate 242 has experience in technology.
+243,Lahore,2,['python '],Candidate 243 has experience in technology.
+244,Islamabad,7,"['Machine Learning', 'Node.js', 'React', 'NodeJS']",Candidate 244 has experience in technology.
+245,Islamabad,3,['NodeJS'],Candidate 245 has experience in technology.
+246,Hyderabad,1,"['Machine Learning', 'Node.js', 'NodeJS']",Candidate 246 has experience in technology.
+247,Islamabad,0,"['SQL', 'Node.js']",Candidate 247 has experience in technology.
+248,Karachi,0,"['Node.js', 'python ']",Candidate 248 has experience in technology.
+249,Lahore,4,"['NodeJS', 'Python', 'SQL']",Candidate 249 has experience in technology.
+250,Hyderabad,6,"['Java', 'React']",Candidate 250 has experience in technology.
+251,Lahore,8,"['python ', 'React', 'NodeJS']",Candidate 251 has experience in technology.
+252,Karachi,6,['Machine Learning'],Candidate 252 has experience in technology.
+253,Karachi,5,"['SQL', 'NodeJS', 'Machine Learning', 'React']",Candidate 253 has experience in technology.
+254,Islamabad,1,"['Python', 'Java', 'python ', 'Node.js']",Candidate 254 has experience in technology.
+255,Hyderabad,5,['SQL'],Candidate 255 has experience in technology.
+256,Karachi,3,"['SQL', 'Node.js', 'Python', 'React']",Candidate 256 has experience in technology.
+257,Islamabad,5,"['NodeJS', 'SQL']",Candidate 257 has experience in technology.
+258,Lahore,1,['React'],Candidate 258 has experience in technology.
+259,Islamabad,5,"['React', 'Python']",Candidate 259 has experience in technology.
+260,Lahore,4,"['Java', 'Node.js']",Candidate 260 has experience in technology.
+261,Lahore,10,['Java'],Candidate 261 has experience in technology.
+262,Hyderabad,7,"['NodeJS', 'SQL', 'Machine Learning', 'Java']",Candidate 262 has experience in technology.
+263,Lahore,7,['Machine Learning'],Candidate 263 has experience in technology.
+264,Hyderabad,10,"['Node.js', 'Machine Learning', 'Python']",Candidate 264 has experience in technology.
+265,Islamabad,8,['Node.js'],Candidate 265 has experience in technology.
+266,Hyderabad,7,['Python'],Candidate 266 has experience in technology.
+267,Islamabad,4,['python '],Candidate 267 has experience in technology.
+268,Hyderabad,7,['Machine Learning'],Candidate 268 has experience in technology.
+269,Lahore,5,"['Java', 'Python', 'React', 'SQL']",Candidate 269 has experience in technology.
+270,Islamabad,1,"['Python', 'python ']",Candidate 270 has experience in technology.
+271,Hyderabad,7,"['NodeJS', 'Java']",Candidate 271 has experience in technology.
+272,Islamabad,6,"['NodeJS', 'Machine Learning', 'Node.js', 'Python']",Candidate 272 has experience in technology.
+273,Islamabad,1,"['python ', 'Node.js', 'NodeJS']",Candidate 273 has experience in technology.
+274,Hyderabad,4,"['Java', 'Machine Learning', 'Python']",Candidate 274 has experience in technology.
+275,Lahore,5,"['SQL', 'python ', 'Node.js']",Candidate 275 has experience in technology.
+276,Karachi,4,"['NodeJS', 'SQL', 'python ', 'Node.js']",Candidate 276 has experience in technology.
+277,Karachi,10,"['NodeJS', 'Python', 'Java', 'Machine Learning']",Candidate 277 has experience in technology.
+278,Lahore,3,"['Machine Learning', 'python ', 'SQL']",Candidate 278 has experience in technology.
+279,Lahore,2,['Node.js'],Candidate 279 has experience in technology.
+280,Karachi,8,['NodeJS'],Candidate 280 has experience in technology.
+281,Lahore,9,"['Java', 'python ', 'SQL', 'Node.js']",Candidate 281 has experience in technology.
+282,Lahore,7,['SQL'],Candidate 282 has experience in technology.
+283,Islamabad,10,"['Machine Learning', 'Node.js']",Candidate 283 has experience in technology.
+284,Islamabad,7,"['React', 'Java']",Candidate 284 has experience in technology.
+285,Hyderabad,3,"['Machine Learning', 'React', 'Java']",Candidate 285 has experience in technology.
+286,Hyderabad,8,"['Java', 'SQL', 'python ', 'Node.js']",Candidate 286 has experience in technology.
+287,Lahore,4,['Machine Learning'],Candidate 287 has experience in technology.
+288,Islamabad,8,['python '],Candidate 288 has experience in technology.
+289,Islamabad,1,"['Node.js', 'React']",Candidate 289 has experience in technology.
+290,Lahore,6,['React'],Candidate 290 has experience in technology.
+291,Hyderabad,5,['SQL'],Candidate 291 has experience in technology.
+292,Karachi,6,"['React', 'Machine Learning', 'Python']",Candidate 292 has experience in technology.
+293,Islamabad,3,['NodeJS'],Candidate 293 has experience in technology.
+294,Karachi,10,"['Java', 'python ', 'Python']",Candidate 294 has experience in technology.
+295,Islamabad,7,"['Machine Learning', 'React']",Candidate 295 has experience in technology.
+296,Karachi,1,['Node.js'],Candidate 296 has experience in technology.
+297,Lahore,2,"['python ', 'SQL', 'Java', 'Machine Learning']",Candidate 297 has experience in technology.
+298,Islamabad,1,['React'],Candidate 298 has experience in technology.
+299,Hyderabad,10,"['python ', 'Python', 'React', 'Node.js']",Candidate 299 has experience in technology.
+300,Karachi,10,"['Java', 'Machine Learning']",Candidate 300 has experience in technology.

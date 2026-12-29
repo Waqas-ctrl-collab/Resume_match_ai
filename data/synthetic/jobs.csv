@@ -1,0 +1,61 @@
+job_id,title,required_skills,preferred_skills,created_at
+1,Data Analyst,"['Python', 'Node.js', 'Java']","['React', 'Node.js']",2026-09-08T00:00:00
+2,AI Engineer,"['python ', 'Node.js', 'Java']","['python ', 'Node.js']",2026-08-06T00:00:00
+3,Backend Developer,"['Python', 'React', 'SQL']","['Python', 'NodeJS']",2026-09-15T00:00:00
+4,ML Engineer,"['Node.js', 'NodeJS', 'Python']","['NodeJS', 'SQL']",2026-12-06T00:00:00
+5,ML Engineer,"['React', 'NodeJS', 'SQL']","['python ', 'SQL']",2026-07-28T00:00:00
+6,ML Engineer,"['Java', 'Python', 'Machine Learning']","['NodeJS', 'SQL']",2026-07-12T00:00:00
+7,AI Engineer,"['Machine Learning', 'NodeJS', 'React']","['Java', 'SQL']",2026-11-19T00:00:00
+8,Python Developer,"['Machine Learning', 'Python', 'Java']","['React', 'Python']",2026-11-02T00:00:00
+9,Python Developer,"['NodeJS', 'Java', 'Node.js']","['SQL', 'Machine Learning']",2026-08-06T00:00:00
+10,Data Analyst,"['Node.js', 'Python', 'NodeJS']","['React', 'Java']",2026-09-23T00:00:00
+11,Python Developer,"['NodeJS', 'Java', 'Python']","['NodeJS', 'React']",2026-09-12T00:00:00
+12,Data Analyst,"['SQL', 'Java', 'python ']","['Machine Learning', 'NodeJS']",2026-08-18T00:00:00
+13,ML Engineer,"['Node.js', 'SQL', 'Python']","['SQL', 'Python']",2026-09-04T00:00:00
+14,Backend Developer,"['Java', 'Node.js', 'Machine Learning']","['NodeJS', 'Python']",2026-12-03T00:00:00
+15,ML Engineer,"['Node.js', 'Java', 'React']","['SQL', 'python ']",2026-06-30T00:00:00
+16,Data Analyst,"['NodeJS', 'React', 'Python']","['NodeJS', 'Node.js']",2026-09-03T00:00:00
+17,ML Engineer,"['Python', 'Machine Learning', 'NodeJS']","['SQL', 'Java']",2026-08-14T00:00:00
+18,AI Engineer,"['Python', 'python ', 'Node.js']","['Machine Learning', 'Python']",2026-11-21T00:00:00
+19,Python Developer,"['React', 'SQL', 'NodeJS']","['NodeJS', 'Java']",2026-09-16T00:00:00
+20,Backend Developer,"['Python', 'Node.js', 'python ']","['Machine Learning', 'Java']",2026-09-19T00:00:00
+21,Data Analyst,"['python ', 'Node.js', 'Machine Learning']","['NodeJS', 'React']",2026-10-04T00:00:00
+22,ML Engineer,"['React', 'Python', 'SQL']","['Java', 'React']",2026-08-13T00:00:00
+23,Data Analyst,"['python ', 'Java', 'SQL']","['Machine Learning', 'python ']",2026-07-20T00:00:00
+24,ML Engineer,"['Machine Learning', 'python ', 'Python']","['Java', 'SQL']",2026-12-05T00:00:00
+25,Data Analyst,"['Java', 'NodeJS', 'React']","['python ', 'SQL']",2026-07-02T00:00:00
+26,ML Engineer,"['NodeJS', 'Machine Learning', 'Python']","['Node.js', 'Java']",2026-11-13T00:00:00
+27,AI Engineer,"['NodeJS', 'Node.js', 'python ']","['python ', 'Machine Learning']",2026-11-18T00:00:00
+28,AI Engineer,"['Machine Learning', 'Python', 'Java']","['NodeJS', 'React']",2026-08-04T00:00:00
+29,AI Engineer,"['python ', 'Python', 'Java']","['SQL', 'NodeJS']",2026-08-23T00:00:00
+30,Backend Developer,"['SQL', 'Machine Learning', 'React']","['python ', 'Machine Learning']",2026-10-03T00:00:00
+31,Python Developer,"['Machine Learning', 'React', 'NodeJS']","['NodeJS', 'python ']",2026-08-04T00:00:00
+32,Backend Developer,"['Java', 'SQL', 'python ']","['SQL', 'Node.js']",2026-12-09T00:00:00
+33,Python Developer,"['Java', 'Machine Learning', 'python ']","['Java', 'Machine Learning']",2026-10-27T00:00:00
+34,ML Engineer,"['Node.js', 'SQL', 'Python']","['Node.js', 'python ']",2026-07-14T00:00:00
+35,Backend Developer,"['Node.js', 'python ', 'NodeJS']","['Node.js', 'Machine Learning']",2026-08-09T00:00:00
+36,Python Developer,"['Java', 'Node.js', 'SQL']","['Java', 'python ']",2026-07-08T00:00:00
+37,Backend Developer,"['NodeJS', 'SQL', 'Node.js']","['Python', 'SQL']",2026-12-16T00:00:00
+38,Python Developer,"['Python', 'NodeJS', 'Node.js']","['Node.js', 'NodeJS']",2026-10-31T00:00:00
+39,Backend Developer,"['SQL', 'Node.js', 'NodeJS']","['Python', 'React']",2026-07-16T00:00:00
+40,Backend Developer,"['Node.js', 'NodeJS', 'Java']","['Machine Learning', 'python ']",2026-07-01T00:00:00
+41,Data Analyst,"['Node.js', 'React', 'Python']","['Python', 'python ']",2026-09-02T00:00:00
+42,Data Analyst,"['Machine Learning', 'React', 'python ']","['NodeJS', 'Node.js']",2026-11-17T00:00:00
+43,ML Engineer,"['NodeJS', 'Machine Learning', 'Java']","['SQL', 'python ']",2026-09-20T00:00:00
+44,Backend Developer,"['python ', 'Java', 'Machine Learning']","['Machine Learning', 'Python']",2026-10-16T00:00:00
+45,Data Analyst,"['React', 'python ', 'Python']","['Python', 'Java']",2026-09-16T00:00:00
+46,Backend Developer,"['SQL', 'python ', 'Machine Learning']","['NodeJS', 'Node.js']",2026-10-04T00:00:00
+47,AI Engineer,"['Java', 'React', 'Node.js']","['Machine Learning', 'React']",2026-10-06T00:00:00
+48,Data Analyst,"['Python', 'Machine Learning', 'React']","['Machine Learning', 'python ']",2026-10-29T00:00:00
+49,Backend Developer,"['NodeJS', 'Python', 'SQL']","['Node.js', 'React']",2026-07-24T00:00:00
+50,Data Analyst,"['Node.js', 'Machine Learning', 'Python']","['python ', 'React']",2026-11-19T00:00:00
+51,ML Engineer,"['NodeJS', 'SQL', 'React']","['NodeJS', 'Python']",2026-09-12T00:00:00
+52,Python Developer,"['React', 'Java', 'Node.js']","['Node.js', 'Python']",2026-09-16T00:00:00
+53,Backend Developer,"['Machine Learning', 'SQL', 'Node.js']","['Node.js', 'SQL']",2026-07-17T00:00:00
+54,Backend Developer,"['python ', 'Machine Learning', 'Python']","['SQL', 'Java']",2026-09-28T00:00:00
+55,Backend Developer,"['NodeJS', 'SQL', 'python ']","['React', 'Node.js']",2026-08-15T00:00:00
+56,Data Analyst,"['Python', 'Machine Learning', 'SQL']","['Java', 'NodeJS']",2026-09-29T00:00:00
+57,Data Analyst,"['Machine Learning', 'python ', 'Node.js']","['Java', 'Machine Learning']",2026-07-20T00:00:00
+58,ML Engineer,"['Java', 'React', 'Node.js']","['Node.js', 'Machine Learning']",2026-09-28T00:00:00
+59,Backend Developer,"['Machine Learning', 'NodeJS', 'Node.js']","['Node.js', 'React']",2026-12-19T00:00:00
+60,ML Engineer,"['NodeJS', 'Machine Learning', 'Python']","['SQL', 'Node.js']",2026-10-06T00:00:00
